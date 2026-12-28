@@ -8,7 +8,7 @@ fn main() {
         // Even an inherited variable must never replace another build's entry.
         let root = PathBuf::from(root);
         let package = PathBuf::from(env::var_os("CARGO_MANIFEST_DIR").unwrap());
-        assert_eq!(root.join("vessels/anomalous-linux-client"), package);
+        assert_eq!(root.join("vessels/linux-client"), package);
         assert_eq!(env::var("TARGET").unwrap(), "x86_64-unknown-none");
         assert!(env::var_os("CARGO_FEATURE_TLS").is_none());
         for name in ["entry.o", "startup.o"] {
